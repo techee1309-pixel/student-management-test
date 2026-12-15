@@ -32,7 +32,10 @@ public class StudentController {
     public StudentController(StudentService stService) { this.stService = stService; }
 
     @GetMapping("/welcome")
-    public String helloStudents() { return "Welcome Students ! You are learning Rest APIs "; }
+    public String welcomeStudents() { return "Welcome Students ! You are learning Rest APIs "; }
+    
+    @GetMapping("/hellostudent")
+    public String helloStudents() { return "Hello Students ! You are learning Rest APIs "; }
 
     @GetMapping("/info/{id}/{name}")
     public StudentDto getStudentInfo(@PathVariable int id, @PathVariable String name) { return stService.getInfo(id, name); }

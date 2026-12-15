@@ -11,6 +11,12 @@ public class TeacherController {
 	@GetMapping("/newteacher")
     public String helloStudents() 
 	{ return "Welcome Students ! New Teacher is Joined "; }
+	
+	@GetMapping("/getAssignedStudents")
+	public String getAllStudentsAssigned() {
+		
+		return "Students Name";
+	}
 
 
 }

@@ -12,7 +12,7 @@ public class AdminController {
     public String helloAdmin() 
 	{ return "Welcome Admin ! you are admin to managed here "; }
 	
-	@GetMapping("/find/{id}")
+	@GetMapping("/findteacher/{id}")
     public String findAdmin() 
 	{ return "This is admin details "; }
 

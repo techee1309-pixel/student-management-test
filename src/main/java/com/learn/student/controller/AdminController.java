@@ -21,6 +21,8 @@ public class AdminController {
 	@PostMapping("/saveinfo")
 	public String saveAdmin()
 	{
+		System.out.println("We are saving the Admin Information");
+		System.out.println("Information saved");
 		return "Admin saved successfully, Now you can login into the system"; 
 	}
 

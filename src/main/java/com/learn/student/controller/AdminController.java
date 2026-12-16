@@ -1,6 +1,7 @@
 package com.learn.student.controller;
 
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
@@ -15,6 +16,13 @@ public class AdminController {
 	@GetMapping("/findAdmin/{id}")
     public String findAdmin() 
 	{ return "This is admin details, You required "; }
+	
+	//Adding save admin API
+	@PostMapping("/saveAdmin")
+	public String saveAdmin()
+	{
+		return "Admin saved successfully"; 
+	}
 
 }
 

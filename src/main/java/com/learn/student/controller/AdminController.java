@@ -18,7 +18,7 @@ public class AdminController {
 	{ return "This is admin details, You required "; }
 	
 	//Adding save admin API
-	@PostMapping("/saveAdmin")
+	@PostMapping("/saveinfo")
 	public String saveAdmin()
 	{
 		return "Admin saved successfully"; 

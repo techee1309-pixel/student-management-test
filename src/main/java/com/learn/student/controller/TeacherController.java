@@ -17,6 +17,10 @@ public class TeacherController {
 		
 		return "Students Name";
 	}
+	
+	@GetMapping("/viewteacher")
+    public String ViewTeacher() 
+	{ return "Showing Teacher Information "; }
 
 
 }
